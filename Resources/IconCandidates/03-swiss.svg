@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <filter id="swshadow" x="150" y="150" width="760" height="780" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#000000" flood-opacity="0.30"/>
+    </filter>
+    <clipPath id="ssquircle"><rect x="64" y="64" width="896" height="896" rx="208"/></clipPath>
+  </defs>
+  <g clip-path="url(#ssquircle)">
+    <rect x="64" y="64" width="896" height="896" fill="#F6F5F0"/>
+
+    <!-- 斜向高亮块 -->
+    <rect x="590" y="64" width="300" height="896" fill="#E4FF3C" opacity="0.9"/>
+
+    <!-- 后层黑框 -->
+    <g filter="url(#swshadow)">
+      <rect x="236" y="200" width="528" height="568" rx="40" fill="#121212"/>
+    </g>
+
+    <!-- 白色内边 -->
+    <rect x="292" y="258" width="416" height="440" rx="14" fill="none" stroke="#F6F5F0" stroke-opacity="0.22" stroke-width="3"/>
+
+    <!-- 大引号（白） -->
+    <text x="294" y="438" font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="200" font-weight="800" fill="#F6F5F0" letter-spacing="-12">“</text>
+
+    <!-- 文本条 -->
+    <rect x="320" y="492" width="300" height="30" rx="4" fill="#F6F5F0"/>
+    <rect x="320" y="548" width="370" height="30" rx="4" fill="#E4FF3C"/>
+    <rect x="320" y="604" width="200" height="30" rx="4" fill="#F6F5F0"/>
+    <rect x="536" y="594" width="16" height="54" rx="3" fill="#E4FF3C"/>
+
+    <!-- 钥匙块（黑底荧光字） -->
+    <rect x="610" y="688" width="180" height="92" rx="20" fill="#121212"/>
+    <text x="700" y="750" text-anchor="middle" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="700" fill="#E4FF3C">⌃C</text>
+
+    <!-- 细黑外框 -->
+    <rect x="86" y="86" width="852" height="852" rx="190" fill="none" stroke="#121212" stroke-opacity="0.14" stroke-width="4"/>
+  </g>
+</svg>

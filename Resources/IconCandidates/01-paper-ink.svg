@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="paperbg" x1="120" y1="80" x2="900" y2="940" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F5EFE2"/>
+      <stop offset="0.6" stop-color="#EDE4D2"/>
+      <stop offset="1" stop-color="#E4D8C2"/>
+    </linearGradient>
+    <filter id="pshadow" x="150" y="130" width="760" height="800" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#2A2012" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="psquircle"><rect x="64" y="64" width="896" height="896" rx="208"/></clipPath>
+  </defs>
+  <g clip-path="url(#psquircle)">
+    <rect x="64" y="64" width="896" height="896" fill="url(#paperbg)"/>
+    <circle cx="170" cy="180" r="240" fill="#FFFFFF" opacity="0.22"/>
+    <circle cx="880" cy="880" r="220" fill="#D8C7A8" opacity="0.28"/>
+
+    <!-- 后卡片 -->
+    <g transform="rotate(-7 512 512)">
+      <rect x="286" y="250" width="480" height="530" rx="92" fill="#E7DDC8" stroke="#1F1B16" stroke-opacity="0.38" stroke-width="4"/>
+    </g>
+
+    <!-- 主卡片 -->
+    <g filter="url(#pshadow)">
+      <rect x="250" y="208" width="524" height="592" rx="96" fill="#FCF8EE"/>
+      <rect x="250" y="208" width="524" height="592" rx="96" fill="none" stroke="#1F1B16" stroke-width="7"/>
+    </g>
+
+    <!-- 书签丝带 -->
+    <path d="M676 106 H744 V296 L710 268 L676 296 Z" fill="#D64F33"/>
+    <path d="M676 106 H688 V296 L676 286 Z" fill="#B93F26" opacity="0.5"/>
+
+    <!-- 引号 -->
+    <text x="300" y="438" font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="220" font-weight="800" fill="#1F1B16" letter-spacing="-12">“</text>
+
+    <!-- 文本行 -->
+    <rect x="330" y="506" width="286" height="28" rx="14" fill="#1F1B16"/>
+    <rect x="330" y="558" width="376" height="28" rx="14" fill="#1F1B16" opacity="0.46"/>
+    <rect x="330" y="610" width="196" height="28" rx="14" fill="#1F1B16"/>
+    <rect x="548" y="600" width="14" height="52" rx="7" fill="#D64F33"/>
+
+    <!-- 钥匙章 -->
+    <rect x="626" y="700" width="164" height="84" rx="24" fill="#1F1B16"/>
+    <text x="708" y="756" text-anchor="middle" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="700" fill="#F8F2E5">⌃C</text>
+
+    <!-- 细框印刷感 -->
+    <rect x="92" y="92" width="840" height="840" rx="184" fill="none" stroke="#1F1B16" stroke-opacity="0.26" stroke-width="4"/>
+  </g>
+</svg>
